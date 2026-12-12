@@ -22,6 +22,8 @@
 
 ![方案与语言：多套方案的切换入口，以及语言按钮](preview-profiles.png)
 
+![方案详情：显示按键开关、摆放和添加入口、每个按键的大小设置](preview-profile-detail.png)
+
 ![全屏摆放：收起设置浮窗后，直接拖动圆键](preview-placement.png)
 
 ## 开始使用
