@@ -1,0 +1,38 @@
+# 掌上键位 (StreamKeypad)
+
+安卓端的串流按键映射工具。通过 Sunshine 接收电脑串流，在手机屏幕上摆放触控键，将输入回传给电脑。它基于 [Moonlight Android v12.2](https://github.com/moonlight-stream/moonlight-android/tree/v12.2)，是非官方衍生项目，与 Moonlight、Sunshine 官方团队无隶属关系。
+
+## 下载源码
+
+[StreamKeypad 12.2-rhythm.5 完整源码包](StreamKeypad-12.2-rhythm.5-source.tar.gz)（[SHA-256 校验值](SHA256SUMS.txt)）。解压即可获得完整 Android 工程、固定版本的子模块和构建说明。当前仅发布源码，暂未提供签名 APK。
+
+## 功能
+
+- 从屏幕键盘选键，把圆形触控区摆到画面中的任意合适位置，同一个键可布置多处。
+- 每个键可选小、中、大；可以隐藏外观，保留触控区。
+- 按游戏保存多套方案并切换，未保存的改动可以还原。
+- 支持多指和长按；摆放模式不向电脑发送按键。内置六键布局只是示例，可以按不同游戏或应用另建方案。
+- 触控方案面板默认英文，可切换简体中文并记住设置。
+
+## 开始使用
+
+1. 在电脑上安装并启动 [Sunshine](https://github.com/LizardByte/Sunshine)。安卓手机安装非 Root 版，先与电脑连上同一个局域网。
+2. 在手机上选择发现的电脑；没发现时，手动输入电脑的局域网 IP 地址。
+3. 手机显示配对 PIN 后，在电脑的 Sunshine 管理网页输入该 PIN。配对后在手机上打开 `Desktop`。
+4. 进入桌面串流后，点右上角齿轮配置触控按键。先用 Windows 记事本或键盘事件查看器验证；具体游戏是否接收输入需实际测试。
+
+本项目与 Moonlight 官方版及早期 Rhythm 测试版可以分别安装。正式版不覆盖早期测试版；旧的配对和键位不会自动迁移。
+
+## 构建
+
+需要 JDK 21、Android SDK 37.0、Build Tools 36.0.0 和 NDK 29.0.14206865。解压完整源码包后，在工程根目录运行：
+
+```sh
+./gradlew :app:assembleNonRootDebug
+```
+
+要生成非 Root 发布候选 APK，请用 `./gradlew :app:assembleNonRootRelease`；本仓库不包含发布签名。更多测试说明见源码包中的 `docs/BUILD-RHYTHM.md`。
+
+## 开源许可证
+
+见 [GPL-3.0](LICENSE.txt) 及源码包中的 `README-UPSTREAM.md`。对应源码、构建文件及第三方许可应随发布版一起提供。
