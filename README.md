@@ -2,9 +2,12 @@
 
 安卓端的串流按键映射工具。通过 Sunshine 接收电脑串流，在手机屏幕上摆放触控键，将输入回传给电脑。它基于 [Moonlight Android v12.2](https://github.com/moonlight-stream/moonlight-android/tree/v12.2)，是非官方衍生项目，与 Moonlight、Sunshine 官方团队无隶属关系。
 
-## 下载源码
+## 下载与源码
 
-[StreamKeypad 12.2-rhythm.5 完整源码包](StreamKeypad-12.2-rhythm.5-source.tar.gz)（[SHA-256 校验值](SHA256SUMS.txt)）。解压即可获得完整 Android 工程、固定版本的子模块和构建说明。当前仅发布源码，暂未提供签名 APK。
+- [下载 v1.0 已签名 APK](https://github.com/blancaxu777/streamkeypad/releases/download/v1.0/StreamKeypad-v1.0.apk)（安卓非 Root 版）
+- [在线浏览触控映射实现](app/src/main/java/com/limelight/ui)：界面叠层、控件、键位、方案和多指输入追踪。
+- [v1.0 发布说明、完整对应源码和校验值](https://github.com/blancaxu777/streamkeypad/releases/tag/v1.0)。直接解压源码附件，即可得到完整 Android 工程和构建说明。
+- [旧版 12.2-rhythm.5 源码压缩包](StreamKeypad-12.2-rhythm.5-source.tar.gz)（[校验值](SHA256SUMS.txt)）
 
 ## 功能
 
