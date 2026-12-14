@@ -1,0 +1,4 @@
+<resources>
+    <string name="palm_release_name" translatable="false">掌上键位</string>
+    <color name="palm_launcher_background">#142A49</color>
+</resources>

@@ -4,6 +4,8 @@
 
 ## 下载与源码
 
+完整 Android 工程可直接在本仓库浏览。
+
 - [下载 v1.0 已签名 APK](https://github.com/blancaxu777/streamkeypad/releases/download/v1.0/StreamKeypad-v1.0.apk)（安卓非 Root 版）
 - [在线浏览触控映射实现](app/src/main/java/com/limelight/ui)：界面叠层、控件、键位、方案和多指输入追踪。
 - [v1.0 发布说明、完整对应源码和校验值](https://github.com/blancaxu777/streamkeypad/releases/tag/v1.0)。直接解压源码附件，即可得到完整 Android 工程和构建说明。
@@ -40,14 +42,14 @@
 
 ## 构建
 
-需要 JDK 21、Android SDK 37.0、Build Tools 36.0.0 和 NDK 29.0.14206865。解压完整源码包后，在工程根目录运行：
+需要 JDK 21、Android SDK 37.0、Build Tools 36.0.0 和 NDK 29.0.14206865。克隆本仓库或解压完整源码附件后，在工程根目录运行：
 
 ```sh
 ./gradlew :app:assembleNonRootDebug
 ```
 
-要生成非 Root 发布候选 APK，请用 `./gradlew :app:assembleNonRootRelease`；本仓库不包含发布签名。更多测试说明见源码包中的 `docs/BUILD-RHYTHM.md`。
+要生成非 Root 发布候选 APK，请用 `./gradlew :app:assembleNonRootRelease`；本仓库不包含发布签名。更多测试说明见[构建与测试说明](docs/BUILD-RHYTHM.md)。
 
 ## 开源许可证
 
-见 [GPL-3.0](LICENSE.txt) 及源码包中的 `README-UPSTREAM.md`。对应源码、构建文件及第三方许可应随发布版一起提供。
+见 [GPL-3.0](LICENSE.txt) 及[上游项目说明](README-UPSTREAM.md)。对应源码、构建文件及第三方许可应随发布版一起提供。
